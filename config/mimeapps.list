@@ -1,0 +1,16 @@
+[Added Associations]
+application/octet-stream=code.desktop;
+application/zip=love.desktop;
+image/png=aseprite-3.desktop;aseprite-2.desktop;
+inode/directory=qurbaqa.desktop;
+text/markdown=open.desktop;
+text/x-csrc=dev.zed.Zed.desktop;
+
+[Default Applications]
+application/octet-stream=code.desktop
+image/png=aseprite-3.desktop;
+inode/directory=qurbaqa.desktop
+text/markdown=open.desktop;
+x-scheme-handler/claude-cli=claude-code-url-handler.desktop
+x-scheme-handler/freetube=freetube.desktop
+x-scheme-handler/jetbrains=jetbrainsd.desktop

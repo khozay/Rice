@@ -1,0 +1,8 @@
+{
+  "plugin:Fuzzy Find Files": "ctrl+p",
+  "plugin:Toggle Project Tree": "ctrl+b",
+  "plugin:Find in Project": "ctrl+shift+f",
+  "plugin:Toggle Source Control": "ctrl+shift+g",
+  "plugin:Toggle Git History": "ctrl+shift+h",
+  "view.openTerminal": "ctrl+esc"
+}

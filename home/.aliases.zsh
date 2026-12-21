@@ -1,0 +1,80 @@
+#  █████╗ ██╗     ██╗ █████╗ ███████╗███████╗███████╗     ██████╗ ███████╗
+# ██╔══██╗██║     ██║██╔══██╗██╔════╝██╔════╝██╔════╝    ██╔═══██╗██╔════╝
+# ███████║██║     ██║███████║███████╗█████╗  ███████╗    ██║   ██║█████╗  
+# ██╔══██║██║     ██║██╔══██║╚════██║██╔══╝  ╚════██║    ██║   ██║██╔══╝  
+# ██║  ██║███████╗██║██║  ██║███████║███████╗███████║    ╚██████╔╝██║     
+# ╚═╝  ╚═╝╚══════╝╚═╝╚═╝  ╚═╝╚══════╝╚══════╝╚══════╝     ╚═════╝ ╚═╝     
+#                                           
+# ██╗  ██╗██╗  ██╗ ██████╗ ███████╗██╗   ██╗
+# ██║ ██╔╝██║  ██║██╔═══██╗╚══███╔╝╚██╗ ██╔╝
+# █████╔╝ ███████║██║   ██║  ███╔╝  ╚████╔╝ 
+# ██╔═██╗ ██╔══██║██║   ██║ ███╔╝    ╚██╔╝  
+# ██║  ██╗██║  ██║╚██████╔╝███████╗   ██║   
+# ╚═╝  ╚═╝╚═╝  ╚═╝ ╚═════╝ ╚══════╝   ╚═╝   
+
+# ls
+alias ls='lsd'
+alias l='ls -lah'
+alias la='ls -A'
+alias lt='ls --tree'
+alias lta='ls --tree -a'
+
+# cd
+alias ..='cd ..'
+alias ...='cd ../..'
+alias ....='cd ../../..'
+-() { cd - }
+
+# core-utils
+alias rm='trash'
+alias cp='cp -iv'
+alias mv='mv -iv'
+alias c='clear'
+alias cat='batcat'
+alias rg='rg --hidden --follow'
+
+# nala
+alias install='sudo nala install'
+alias update='sudo nala upgrade'
+alias list='sudo nala list -u'
+alias show='nala show'
+alias search='nala search'
+alias purge='sudo nala purge'
+alias remove='sudo nala remove'
+alias autoremove='sudo nala autoremove --purge'
+
+# zsh
+alias src='source ~/.zshrc'
+alias e='nvim ~/.zshrc'
+alias ee='nvim ~/.zshenv'
+alias ea='nvim ~/.aliases.zsh'
+alias ef='nvim ~/.functions.zsh'
+
+# utils
+alias ai='claude'
+alias agyx='agy --dangerously-skip-permissions --mode auto'
+alias vim='nvim'
+alias nvim='/home/khozy/Programs/nvim/nvim-linux-x86_64.appimage'
+alias copy='xclip -selection clipboard'
+alias paste='xclip -selection clipboard -o'
+alias clock='tty-clock -c -s -b -t -C 6'
+alias ld='lazydocker'
+alias lg='lazygit'
+alias t='~/.local/bin/tmux-sessionizer.sh'
+
+# exercism
+# alias es='exercism submit'
+# alias ej='exercism submit ./src/main/java/*.java'
+
+# tlp
+alias charge='sudo tlp fullcharge'
+
+# fetch
+alias f='fastfetch'
+alias cf='clear;fastfetch;'
+
+# off
+alias off='sudo shutdown now'
+
+# nuke containers
+alias nuke='docker rm -f $(docker ps -aq); docker system prune -a --volumes -f;'

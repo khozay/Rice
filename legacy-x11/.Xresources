@@ -1,0 +1,14 @@
+! X Resources Configuration
+! This file will be populated by pywal/wpg
+
+Xft.dpi: 96
+Xft.antialias: true
+Xft.hinting: true
+Xft.rgba: rgb
+Xft.autohint: false
+Xft.hintstyle: hintslight
+Xft.lcdfilter: lcddefault
+
+! Terminal colors will be set by pywal
+Xcursor.theme: Bibata-Modern-Classic
+Xcursor.size: 16

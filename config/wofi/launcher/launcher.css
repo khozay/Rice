@@ -1,0 +1,44 @@
+* {
+    font-family: "FantasqueSansM Nerd Font";
+    font-size: 25px;
+    border: none;
+    color: #cdd6f4;
+}
+
+#window {
+    background: transparent;
+}
+
+#outer-box {
+    padding: 10px;
+    background: rgba(30, 30, 46, 0.7);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+#inner-box {
+    background: transparent;
+}
+
+#input {
+    margin-bottom: 10px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+    background: rgba(49, 50, 68, 0.6);
+    color: #cdd6f4;
+    box-shadow: none;
+}
+
+#input:focus {
+    outline: none;
+    border: none;
+    box-shadow: none;
+}
+
+#entry:selected {
+    outline: none;
+    border-radius: 10px;
+    background: rgba(203, 166, 247, 0.25);
+    color: #cba6f7;
+}

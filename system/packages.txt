@@ -1,0 +1,38 @@
+# Installed Rice Tools & Locations
+# Generated: 2026-12-21T10:39:44+05:00
+
+niri                 /usr/local/bin/niri
+waybar               /usr/bin/waybar
+wofi                 /usr/bin/wofi
+mako                 /usr/local/bin/mako
+foot                 /usr/bin/foot
+alacritty            MISSING
+swww                 /usr/local/bin/swww
+swww-daemon          /usr/local/bin/swww-daemon
+quickshell           /usr/local/bin/quickshell
+swaylock             /usr/bin/swaylock
+fastfetch            /usr/bin/fastfetch
+btop                 /usr/bin/btop
+htop                 /usr/bin/htop
+tmux                 /usr/bin/tmux
+zsh                  /usr/bin/zsh
+fzf                  /usr/bin/fzf
+lsd                  /usr/bin/lsd
+fdfind               /usr/bin/fdfind
+batcat               /usr/bin/batcat
+zoxide               /usr/bin/zoxide
+brightnessctl        /usr/bin/brightnessctl
+wpctl                /usr/bin/wpctl
+playerctl            /usr/bin/playerctl
+blueman-manager      /usr/bin/blueman-manager
+pavucontrol          /usr/bin/pavucontrol
+nmcli                /usr/bin/nmcli
+wl-copy              /usr/bin/wl-copy
+xwayland-satellite   /usr/local/bin/xwayland-satellite
+duf                  /usr/bin/duf
+lazydocker           /home/khozy/.local/bin/lazydocker
+sensors              /usr/bin/sensors
+m3wal                /home/khozy/.local/bin/m3wal
+matn                 /home/khozy/.local/bin/matn
+nargis               /home/khozy/.local/bin/nargis
+qurbaqa              /home/khozy/.local/bin/qurbaqa

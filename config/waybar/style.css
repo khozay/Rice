@@ -1,0 +1,160 @@
+* {
+  border: none;
+  font-family: "FantasqueSansM Nerd Font Mono", "FantasqueSansM Nerd Font";
+  font-size: 18px;
+  font-weight: bold;
+  min-height: 0;
+  color: #cdd6f4;
+}
+
+window#waybar {
+  border-radius: 0px;
+  background-color: rgba(30, 30, 46, 0.55);
+}
+
+#backlight,
+#custom-bluetooth,
+#network,
+#custom-network,
+#custom-me,
+#clock,
+#disk,
+#memory,
+#cpu,
+#temperature,
+#battery,
+#pulseaudio,
+#custom-docker {
+  padding: 0px;
+}
+
+#workspaces button {
+  padding: 0px;
+  margin: 0px;
+  margin: 0px;
+}
+
+#workspaces button:hover {
+  background-color: rgba(203, 166, 247, 0.12);
+}
+
+#workspaces button.active {
+  opacity: 0.75;
+  background-color: #868686;
+}
+
+#workspaces button.urgent {
+  color: #1e1e2e;
+  background-color: #f38ba8;
+}
+
+#workspaces button.visible {
+  color: #cdd6f4;
+}
+
+/* Left modules */
+#pulseaudio {
+  color: #89dceb;
+}
+
+#backlight {
+  color: #f9e2af;
+}
+
+#custom-bluetooth {
+  color: #89b4fa;
+}
+
+#custom-network,
+#network {
+  color: #a6e3a1;
+}
+
+#network.disconnected {
+  color: #f38ba8;
+}
+
+/* Center modules */
+#custom-me {
+  color: #cba6f7;
+}
+
+#clock {
+  color: #fab387;
+}
+
+#disk {
+  color: #a6e3a1;
+}
+
+#disk.warning {
+  color: #f9e2af;
+}
+
+#disk.critical {
+  color: #f38ba8;
+}
+
+/* Right modules */
+#memory {
+  color: #b4befe;
+}
+
+#cpu {
+  color: #f38ba8;
+}
+
+#temperature {
+  color: #fab387;
+}
+
+#temperature.critical {
+  color: #f38ba8;
+}
+
+#battery {
+  color: #a6e3a1;
+}
+
+#battery.warning:not(.charging) {
+  color: #f9e2af;
+}
+
+#battery.critical:not(.charging) {
+  color: #f38ba8;
+}
+
+#battery.charging {
+  color: #94e2d5;
+}
+
+#battery.full {
+  color: #a6e3a1;
+}
+
+#custom-docker {
+  color: #89b4fa;
+}
+
+#custom-docker.warning {
+  color: #f9e2af;
+}
+
+#custom-docker.critical,
+#custom-docker.error {
+  color: #f38ba8;
+}
+
+#workspaces {}
+
+tooltip {
+  border: 0px solid rgba(203, 166, 247, 0.4);
+  border-radius: 0px;
+  background-color: rgba(30, 30, 46, 0.9);
+  opacity: 0.95;
+}
+
+tooltip label {
+  padding: 0px;
+  color: #cdd6f4;
+}

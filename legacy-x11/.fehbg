@@ -1,0 +1,2 @@
+#!/bin/sh
+feh --no-fehbg --bg-fill '/home/khozy/Pictures/Wallpaper/gruvbox-abstract-shapes-7680x4320-v0-p2oydeg58dca1.webp' 

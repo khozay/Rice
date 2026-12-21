@@ -1,0 +1,119 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 0,
+  "spacing": 8,
+  "modules-left": [
+    "custom/me",
+    "pulseaudio",
+    "backlight",
+    "custom/bluetooth",
+    "custom/network"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "disk",
+    "niri/workspaces",
+    "memory",
+    "cpu",
+    "temperature",
+    "battery",
+    "custom/docker"
+  ],
+  "backlight": {
+    "device": "intel_backlight",
+    "format": "BRI:{percent}%",
+    "on-scroll-up": "brightnessctl set +5%",
+    "on-scroll-down": "brightnessctl set 5%-",
+    "tooltip": false
+  },
+  "niri/workspaces": {
+    "format": "{index}",
+    "on-click": "activate"
+  },
+  "custom/bluetooth": {
+    "exec": "~/.config/waybar/scripts/bt.sh",
+    "interval": 2,
+    "on-click": "blueman-manager",
+    "format": "BT:{}",
+    "tooltip": false
+  },
+  "custom/network": {
+    "exec": "~/.config/waybar/scripts/net.sh",
+    "interval": 5,
+    "return-type": "json",
+    "on-click": "sh -c '$HOME/.config/wofi/network/network.sh &'",
+    "tooltip": true
+  },
+  "custom/me": {
+    "format": "KHOZY",
+    "on-click": "foot --title fastfetch --app-id fastfetch -e sh -c 'fastfetch && zsh'",
+    "tooltip": false
+  },
+  "clock": {
+    "interval": 1,
+    "format": "{:%B/%e/%I:%M}",
+    "tooltip": false
+  },
+  "memory": {
+    "interval": 8,
+    "format": "MEM:{percentage}%",
+    "on-click": "foot -e btop",
+    "tooltip": false
+  },
+  "cpu": {
+    "interval": 5,
+    "format": "CPU:{usage}%",
+    "on-click": "foot -e btop",
+    "tooltip": false
+  },
+  "temperature": {
+    "exec": "~/.config/waybar/scripts/sensors.sh",
+    "interval": 2,
+    "format": "TMP:{}%",
+    "tooltip": true,
+    "on-click": "foot sh -c 'watch -n 1 sensors'"
+  },
+  "battery": {
+    "bat": "BAT1",
+    "adapter": "AC0",
+    "on-click": "foot sh -c 'watch -n 1 upower -d'",
+    "states": {
+      "good": 80,
+      "warning": 30,
+      "critical": 15
+    },
+    "format": "BAT:{capacity}%",
+    "format-charging": "CHR:{capacity}%",
+    "format-plugged": "AC:{capacity}%",
+    "tooltip": false
+  },
+  "pulseaudio": {
+    "format": "VOL:{volume}%",
+    "format-muted": "MUT",
+    "on-click": "pavucontrol",
+    "tooltip": false
+  },
+  "disk": {
+    "interval": 30,
+    "format": "DSK:{specific_used:0.0f}/{specific_total:0.0f}GB",
+    "unit": "GB",
+    "path": "/",
+    "states": {
+      "warning": 70,
+      "critical": 85
+    },
+    "on-click": "foot --app-id disk-viewer -e ~/.config/waybar/scripts/disk.sh",
+    "tooltip-format": "{used} / {total} used",
+    "tooltip": true
+  },
+  "custom/docker": {
+    "format": "DCK:{}",
+    "exec": "~/.config/waybar/scripts/docker.sh",
+    "interval": 3,
+    "return-type": "json",
+    "on-click": "sh -c 'pgrep -x lazydocker >/dev/null && pkill -x lazydocker || /usr/bin/foot --app-id lazydocker -e /home/khozy/.local/bin/lazydocker'"
+  }
+}

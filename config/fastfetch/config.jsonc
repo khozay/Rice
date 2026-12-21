@@ -1,0 +1,114 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "builtin",
+    "source": "debian",
+    "padding": {
+      "top": 1,
+      "left": 1,
+      "right": 3
+    },
+    "color": {
+      "1": "38;2;243;139;168"
+    }
+  },
+  "display": {
+    "separator": " 󰄾 "
+  },
+  "modules": [
+    {
+      "type": "title",
+      "format": "{#1}{#38;2;203;166;247}󰇥 {user-name}{#}{#38;2;166;173;200}@{host-name}{#}"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;108;112;134}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}"
+    },
+    {
+      "type": "os",
+      "key": "󰣚 OS  ",
+      "keyColor": "38;2;137;180;250"
+    },
+    {
+      "type": "kernel",
+      "key": "󰒋 KER ",
+      "keyColor": "38;2;180;190;254"
+    },
+    {
+      "type": "uptime",
+      "key": "󰅐 UPT ",
+      "keyColor": "38;2;249;226;175"
+    },
+    {
+      "type": "wm",
+      "key": " WM  ",
+      "keyColor": "38;2;203;166;247"
+    },
+    {
+      "type": "shell",
+      "key": " SH  ",
+      "keyColor": "38;2;166;227;161"
+    },
+    {
+      "type": "terminal",
+      "key": "󰆍 TRM ",
+      "keyColor": "38;2;148;226;213"
+    },
+    {
+      "type": "font",
+      "key": " FNT ",
+      "keyColor": "38;2;245;194;231"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 PKG ",
+      "keyColor": "38;2;250;179;135"
+    },
+    {
+      "type": "display",
+      "key": "󰍹 DIS ",
+      "keyColor": "38;2;137;220;235",
+      "format": "{1}x{2} @ {3}Hz"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;108;112;134}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU ",
+      "keyColor": "38;2;137;180;250",
+      "format": "{1} @ {7}"
+    },
+    {
+      "type": "gpu",
+      "key": "󰢮 GPU ",
+      "keyColor": "38;2;116;199;236",
+      "format": "{2}"
+    },
+    {
+      "type": "memory",
+      "key": "󰍛 MEM ",
+      "keyColor": "38;2;203;166;247"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 DSK ",
+      "keyColor": "38;2;166;227;161"
+    },
+    {
+      "type": "battery",
+      "key": " BAT ",
+      "keyColor": "38;2;148;226;213"
+    },
+    {
+      "type": "custom",
+      "format": "{#38;2;108;112;134}━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━{#}"
+    },
+    {
+      "type": "colors",
+      "symbol": "circle",
+      "paddingLeft": 2
+    }
+  ]
+}

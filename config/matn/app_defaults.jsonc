@@ -1,0 +1,79 @@
+// Matn Default App Settings Reference (JSONC)
+// Copy any key into ~/.config/matn/tui_settings.json (User Settings) to customize.
+{
+  // --- Appearance (User) ---
+  "theme": "Default", // Installed theme name (e.g. "Tokyo Night", "Catppuccin Mocha")
+  "fontFamily": "", // Absolute path to monospace .ttf / .otf font file
+  "fontSize": 16, // FreeType pixel size (10..48)
+  "tabBarStyle": "vim", // "vim" | "modern"
+  "blurredBackground": false, // Transparent background with compositor blur
+  "showIcons": true, // Show Nerd Font icons in UI
+  "windowPadding": 0, // Outer margin in pixels (0..32)
+  "treeVisible": false, // File tree sidebar visibility
+  "treeWidth": 28, // File tree width in columns (12..80)
+  "treeIndent": 1, // File tree nesting indent spaces (1..4)
+
+  // --- Text Editor (User) ---
+  "showLineNumbers": true, // Show line number gutter
+  "gutterPadding": 2, // Gutter spacing (1..4)
+  "tabSize": 4, // Columns per indentation level (1..8)
+  "useTabs": false, // false = Spaces, true = Tabs
+  "autoIndent": true, // Auto-indent on Enter
+  "autoClose": true, // Auto-close brackets and quotes
+  "cursorBlink": true, // Caret blinking
+  "cursorBlinkRate": 500, // Caret blink interval in ms (200..1500)
+  "scrollMovesCursor": true, // Keep caret inside viewport when scrolling
+
+  // --- Formatting (User -> LSP) ---
+  "formatting": {
+    "d": {
+      "braceStyle": "otbs", // "allman" | "otbs" (K&R) | "stroustrup"
+      "overrideEditorconfig": true, // Override .editorconfig with Matn dfmt options
+      "templateConstraintStyle": "conditional_newline_indent", // "conditional_newline_indent" | "conditional_newline" | "always_newline" | "always_newline_indent"
+      "spaceAfterCast": true,
+      "splitOperatorAtLineEnd": false,
+      "selectiveImportSpace": true,
+      "compactLabeledStatements": true,
+      "spaceBeforeFunctionParameters": false,
+      "spaceBeforeAAColon": false,
+      "keepLineBreaks": true,
+    }
+  },
+
+  // --- Status Bar (User) ---
+  "statusBar": {
+    "cursorPos": true,
+    "lineCount": true,
+    "selection": true,
+    "wordCount": true,
+    "reviewHunk": true,
+    "watcher": true,
+    "language": true,
+    "indentation": true,
+    "encoding": true,
+    "saveStatus": false,
+    "help": false
+  },
+
+  // --- App Extensions & Features (App) ---
+  "extensions": {
+    "syntax": true,
+    "suggestions": true,
+    "diagnostics": true,
+    "projectFind": true,
+    "projectWatcher": true,
+    "watcherInteractiveReview": true,
+    "watcherAutoReloadClean": true,
+    "topBarVisible": true,
+    "menuBarVisible": true,
+    "virtualKeyboardVisible": false
+  },
+
+  // --- Plugin & LSP Keys (App) ---
+  "pluginConfig": {
+    "minimap.width": "16",
+    "stickyscroll.enabled": "true",
+    "stickyscroll.maxLines": "4",
+    "lsp.d.dubConfiguration": "auto"
+  }
+}

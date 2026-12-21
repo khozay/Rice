@@ -1,0 +1,22 @@
+{
+    "confirmDelete": true,
+    "dirsFirst": true,
+    "editor": "matn",
+    "fontPath": "\/home\/khozy\/.local\/share\/fonts\/FantasqueSansMNerdFontMono-Regular.ttf",
+    "fontSize": 18,
+    "gapAll": 0,
+    "gapBottom": 0,
+    "gapLeft": 0,
+    "gapRight": 0,
+    "gapTop": 0,
+    "showBottomBar": true,
+    "showHidden": false,
+    "showMenuBar": true,
+    "showSidebar": false,
+    "sidebarWidth": 24,
+    "sortBy": "name",
+    "sortReverse": false,
+    "terminal": "auto",
+    "themeName": "VS Code Dark",
+    "viewMode": "miller"
+}

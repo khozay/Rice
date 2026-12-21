@@ -1,0 +1,24 @@
+# ~/.themes
+WhiteSur-Dark
+WhiteSur-Dark-hdpi
+WhiteSur-Dark-solid
+WhiteSur-Dark-solid-hdpi
+WhiteSur-Dark-solid-xhdpi
+WhiteSur-Dark-xhdpi
+WhiteSur-Light
+WhiteSur-Light-hdpi
+WhiteSur-Light-solid
+WhiteSur-Light-solid-hdpi
+WhiteSur-Light-solid-xhdpi
+WhiteSur-Light-xhdpi
+
+# ~/.local/share/icons
+Bibata-Modern-Classic
+hicolor
+
+# /usr/share/icons (relevant)
+Adwaita
+hicolor
+Papirus
+Papirus-Dark
+Papirus-Light

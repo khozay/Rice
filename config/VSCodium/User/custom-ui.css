@@ -1,0 +1,74 @@
+/* Global font */
+* {
+    font-family: "FantasqueSansM Nerd Font Mono", monospace !important;
+    font-size: 14px !important;
+}
+
+/*
+ * EXPLORER — FORCE 14px ROW HEIGHT
+ *
+ * JavaScript injection is required because CSS alone
+ * cannot change the virtual-list row height.
+ *
+ * Python injection (patches Custom UI Style backup):
+ *
+ * python3 - <<'PY'
+ * from pathlib import Path
+ *
+ * p = Path.home() / "Programs/code/AppDir/bin/resources/app/out/vs/workbench/workbench.desktop.main.custom-ui-style.js"
+ * s = p.read_text()
+ *
+ * old = "NPt=class{static getHeight(){return di.sidebarSize22}getHeight(o){return di.sidebarSize22}getTemplateId(o){return one.ID}}"
+ * new = "NPt=class{static getHeight(){return di.sidebarSize22}getHeight(o){return 14}getTemplateId(o){return one.ID}}"
+ *
+ * count = s.count(old)
+ * if count != 1:
+ *     raise SystemExit(f"Stopped: expected exactly 1 match, found {count}")
+ *
+ * p.write_text(s.replace(old, new, 1))
+ * print("Saved copy patched successfully.")
+ * PY
+ */
+
+/* Explorer rows */
+.explorer-folders-view .monaco-list-row,
+.explorer-folders-view .monaco-tl-row,
+.explorer-folders-view .monaco-tl-contents {
+    height: 14px !important;
+    line-height: 14px !important;
+}
+
+/* Explorer labels */
+.explorer-folders-view .monaco-icon-label,
+.explorer-folders-view .monaco-icon-label-container {
+    display: flex !important;
+    align-items: center !important;
+    height: 14px !important;
+    min-height: 14px !important;
+    line-height: 14px !important;
+    min-width: 0 !important;
+}
+
+.explorer-folders-view .monaco-icon-label {
+    flex: 1 1 auto !important;
+    width: 100% !important;
+    overflow: visible !important;
+}
+
+.explorer-folders-view .monaco-icon-label-container {
+    flex: 1 1 auto !important;
+    width: auto !important;
+    overflow: hidden !important;
+}
+
+.explorer-folders-view .monaco-icon-name-container {
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    line-height: 14px !important;
+}
+
+/* Fix built-in 22px file icon */
+.explorer-folders-view .monaco-icon-label:before {
+    height: 14px !important;
+    line-height: 14px !important;
+}

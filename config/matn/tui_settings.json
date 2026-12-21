@@ -1,0 +1,147 @@
+// Matn Editor User Settings (JSONC)
+// Save (Ctrl+S) to reload settings and update active language servers.
+// Press Ctrl+Space inside any object to suggest unset Matn settings.
+{
+  // --- Appearance ---
+  "theme": "Gruvbox Dark", // Active theme extension name
+  "fontFamily": "\/home\/khozy\/.local\/share\/fonts\/FantasqueSansMNerdFontMono-Regular.ttf", // Path to monospace TTF/OTF font
+  "fontSize": 20, // Font size in pixels (10..48)
+  "tabBarStyle": "matn.tabbar.modern", // "vim" | "modern"
+  "blurredBackground": false, // Transparent background with compositor blur
+  "showIcons": true, // Show Nerd Font file & UI icons
+  "windowPadding": 0.0, // Outer window margin in pixels (0..32)
+  "treeVisible": true, // Show file tree sidebar when a project is open
+  "treeWidth": 30, // File tree width in columns (12..80)
+  "treeIndent": 1, // File tree nesting indent spaces (1..4)
+
+  // --- Text Editor ---
+  "showLineNumbers": true, // Show line numbers gutter
+  "gutterPadding": 2, // Spaces between line numbers and code (1..4)
+  "tabSize": 2, // Spaces per indentation level (1..8)
+  "useTabs": true, // true = insert Tab characters, false = Spaces
+  "autoIndent": true, // Syntax-aware auto-indentation on Enter
+  "autoClose": true, // Auto-close brackets and quotes
+  "cursorBlink": true, // Enable caret blinking
+  "cursorBlinkRate": 300, // Blink interval in ms (200..1500)
+  "scrollMovesCursor": true, // Keep cursor inside viewport when scrolling
+
+  // --- Formatting (LSP / dfmt) ---
+  "formatting": {
+    "d": {
+      "braceStyle": "otbs", // "allman" | "otbs" (K&R) | "stroustrup"
+      "overrideEditorconfig": true, // Prefer Matn dfmt settings over .editorconfig
+      "templateConstraintStyle": "conditional_newline_indent", // "conditional_newline_indent" | "conditional_newline" | "always_newline" | "always_newline_indent"
+      "spaceAfterCast": true, // Space after cast(...) closing paren
+      "splitOperatorAtLineEnd": false, // Place operators at end of wrapped lines
+      "selectiveImportSpace": true, // Space before ':' in selective imports
+      "compactLabeledStatements": true, // Label on same line as switch/for/foreach/while
+      "spaceBeforeFunctionParameters": false, // Space before '(' in function declarations
+      "spaceBeforeAAColon": false, // Space before ':' in associative array literals
+      "keepLineBreaks": true // Preserve existing line breaks
+    }
+  },
+
+  // --- Status Bar Elements ---
+  "statusBar": {
+    "changeDetector": true,
+    "cursorPos": true,
+    "encoding": true,
+    "help": true,
+    "indentation": true,
+    "language": true,
+    "lineCount": true,
+    "reviewHunk": true,
+    "saveStatus": true,
+    "selection": true,
+    "wordCount": true
+  },
+
+  // --- App Extensions & Features ---
+  "extensions": {
+    "changeDetector": true,
+    "changeDetectorAutoReloadClean": true,
+    "changeDetectorInteractiveReview": false,
+    "diagnostics": false,
+    "matn.changedetector": true,
+    "matn.diagnostics": false,
+    "matn.doctor": false,
+    "matn.ext.braces": true,
+    "matn.ext.breadcrumbs": true,
+    "matn.ext.codelens": true,
+    "matn.ext.dlang": true,
+    "matn.ext.errorlens": true,
+    "matn.ext.fontpicker": true,
+    "matn.ext.git": true,
+    "matn.ext.gitblame": true,
+    "matn.ext.indentguides": true,
+    "matn.ext.menubar": false,
+    "matn.ext.minimap": true,
+    "matn.ext.scroller": true,
+    "matn.ext.trailing": true,
+    "matn.ext.treeview": true,
+    "matn.filepicker": false,
+    "matn.help": true,
+    "matn.home": true,
+    "matn.marketplace": true,
+    "matn.projectfind": false,
+    "matn.settings": false,
+    "matn.suggestions": true,
+    "matn.syntax": true,
+    "matn.syntax.c": false,
+    "matn.syntax.d": false,
+    "matn.syntax.gradle": false,
+    "matn.syntax.html": false,
+    "matn.syntax.java": false,
+    "matn.syntax.javascript": false,
+    "matn.syntax.json": false,
+    "matn.syntax.kotlin": false,
+    "matn.syntax.markdown": false,
+    "matn.syntax.proguard": false,
+    "matn.syntax.properties": false,
+    "matn.syntax.python": false,
+    "matn.syntax.qml": false,
+    "matn.syntax.shell": false,
+    "matn.syntax.toml": false,
+    "matn.syntax.xml": false,
+    "matn.syntax.yaml": false,
+    "matn.tabbar.modern": true,
+    "matn.tabbar.vim": true,
+    "matn.theme.default": false,
+    "matn.theme.gruvbox_dark": true,
+    "matn.trustdialog": true,
+    "menuBarVisible": true,
+    "projectFind": false,
+    "suggestions": true,
+    "syntax": true,
+    "topBarVisible": false,
+    "virtualKeyboardVisible": true
+  },
+
+  // --- Plugin & LSP Overrides (e.g. "lsp.d.settings", "minimap.width") ---
+  "pluginConfig": {
+    "agy.model": "gemini-4-hydrogen-high",
+    "file.smartMove.promptPath": "",
+    "git.treeMode": "true",
+    "menubar.visible": "true",
+    "minimap.highlights": "",
+    "minimap.width": "14",
+    "setting.Auto Suggestions": "On",
+    "setting.Auto-Reload Clean Buffers": "On",
+    "setting.Change Detector": "On",
+    "setting.Color Braces": "On",
+    "setting.D DUB Configuration": "auto (unittest)",
+    "setting.Indent Guides": "Off",
+    "setting.Interactive Diff Review": "Off",
+    "setting.Notify on Change": "Off",
+    "setting.Rainbow Indent": "On",
+    "setting.Syntax Highlighting": "On",
+    "setting.serve-d Language Server": "On",
+    "topbar.visible": "false",
+    "treeview.indent": "1",
+    "treeview.showGitDir": "false",
+    "treeview.showHidden": "true",
+    "treeview.visible": "true",
+    "treeview.width": "30",
+    "virtualkeyboard.visible": "true"
+  }
+}

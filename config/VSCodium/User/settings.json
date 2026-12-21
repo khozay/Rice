@@ -1,0 +1,78 @@
+{
+  // Hide all surrounding UI
+  "workbench.activityBar.location": "hidden",
+  "workbench.sideBar.visible": false,
+  "workbench.panel.defaultLocation": "bottom",
+  // Maximum compactness
+  "workbench.list.smoothScrolling": false,
+  "window.commandCenter": false,
+  // Minimal editor
+  "editor.minimap.enabled": true,
+  "editor.stickyScroll.enabled": true,
+  "editor.glyphMargin": false,
+  "editor.folding": true,
+  "editor.scrollbar.vertical": "hidden",
+  "editor.scrollbar.horizontal": "hidden",
+  "editor.overviewRulerBorder": false,
+  // Hide tabs
+  // "workbench.editor.showTabs": "none",
+  "workbench.editor.tabSizing": "fit",
+  "window.density.editorTabHeight": "compact",
+  "workbench.editor.editorActionsLocation": "hidden",
+  // Hide breadcrumbs
+  "breadcrumbs.enabled": true,
+  "window.titleBarStyle": "native",
+  "window.menuBarVisibility": "hidden",
+  // No distractions
+  "zenMode.hideStatusBar": true,
+  "zenMode.hideActivityBar": true,
+  "workbench.layoutControl.enabled": false,
+  "workbench.browser.showInTitleBar": false,
+  "zenMode.showTabs": "single",
+  "d.dubCompiler": "dmd",
+  "d.stdlibPath": "auto",
+  "d.dubPath": "/usr/bin/dub",
+  "d.dmdPath": "/usr/bin/dmd",
+  // Font stuff
+  "editor.fontFamily": "FantasqueSansM Nerd Font Mono",
+  "editor.fontSize": 14,
+  "editor.fontWeight": "400",
+  "editor.fontLigatures": true,
+  // Line spacing
+  "editor.lineHeight": 14,
+  "editor.letterSpacing": 0,
+  // Editor spacing
+  "editor.padding.top": 0,
+  "editor.padding.bottom": 0,
+  // Text rendering
+  "editor.cursorStyle": "block",
+  "editor.cursorWidth": 2,
+  "editor.smoothScrolling": false,
+  // Remove visual clutter
+  "editor.renderWhitespace": "none",
+  "editor.guides.indentation": true,
+  "editor.bracketPairColorization.enabled": false,
+  "workbench.tree.indent": 8,
+  "workbench.tree.enableStickyScroll": true,
+  "workbench.tree.expandMode": "singleClick",
+  "workbench.tree.renderIndentGuides": "always",
+  "workbench.list.rowHeight": 14,
+  "workbench.activityBar.iconClickBehavior": "focus",
+  "workbench.fontAliasing": "antialiased",
+  "custom-ui-style.font.monospace": "FantasqueSansM Nerd Font Mono",
+  "custom-ui-style.external.imports": [
+    "file://${userHome}/.config/VSCodium/User/custom-ui.css"
+  ],
+  "editor.formatOnSave": true,
+  "editor.minimap.size": "fit",
+  "[d]": {
+    "editor.defaultFormatter": "webfreak.code-d",
+    "editor.formatOnSave": true
+  },
+  "d.dcdClientPath": "/home/khozy/.dub/packages/dcd-0.16.2/dcd/bin/dcd-client",
+  "d.dcdServerPath": "/home/khozy/.dub/packages/dcd-0.16.2/dcd/bin/dcd-server",
+  "workbench.colorTheme": "Monokai Pro (Filter Octagon)",
+  "d.alwaysShowDubStatusButtons": true,
+  "dfmt.braceStyle": "knr",
+  "workbench.iconTheme": "Monokai Pro (Filter Octagon) Icons"
+}
