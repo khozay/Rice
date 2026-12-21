@@ -1,8 +1,9 @@
-
-`█ ▄▀ █▄▄   ▄▄  ▄▄▄▄ ▄  ▄ █  ▄▄▄     ▄ ▄▄ ▀  ▄▄▄  ▄▄`
-`█▀▄  █  █ █  █  ▄▀  █  █   ▀▀▄▄     █▀   █ █    █▀▀▀`
-`▀  ▀ ▀  ▀  ▀▀  ▀▀▀▀  ▀▀█   ▀▀▀      ▀    ▀  ▀▀▀  ▀▀▀`
-`                     ▀▀`
+```text
+█ ▄▀ █▄▄   ▄▄  ▄▄▄▄ ▄  ▄ █  ▄▄▄     ▄ ▄▄ ▀  ▄▄▄  ▄▄
+█▀▄  █  █ █  █  ▄▀  █  █   ▀▀▄▄     █▀   █ █    █▀▀▀
+▀  ▀ ▀  ▀  ▀▀  ▀▀▀▀  ▀▀█   ▀▀▀      ▀    ▀  ▀▀▀  ▀▀▀
+                     ▀▀
+```
 
 Centralized collection of my Wayland (`niri`) ricing configuration, dotfiles, scripts, custom app settings, and system inventories.
 
